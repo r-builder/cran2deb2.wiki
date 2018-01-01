@@ -1,0 +1,2 @@
+- Change maintainer email address for source builds
+- Will sources be signed?
